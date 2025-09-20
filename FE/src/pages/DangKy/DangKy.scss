@@ -1,0 +1,17 @@
+.btn-dangKy {
+  background-color: #546ce8;
+  color: white;
+  border: none;
+  padding: 7px 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+
+  &:hover {
+    background-color: darken(#546ce8, 10%);
+  }
+
+  &:active {
+    background-color: darken(#546ce8, 15%);
+  }
+}

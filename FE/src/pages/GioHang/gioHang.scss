@@ -1,0 +1,75 @@
+.cart-container {
+  font-family: Arial, sans-serif;
+
+  .table th,
+  .table td {
+    vertical-align: middle;
+    text-align: center;
+  }
+  .table {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+  }
+
+  .note {
+    margin-top: 20px;
+  }
+
+  .hover-name:hover {
+    color: #546ce8;
+  }
+
+  .img-cart {
+    max-width: 100px;
+    max-height: 100px;
+    width: 100%;
+    padding: 5px;
+  }
+  .total {
+    font-weight: bold;
+    color: #546ce8;
+    font-size: 1.5rem;
+  }
+  .btn-xoa {
+    border: none;
+    background-color: white;
+    &:hover {
+      color: #546ce8;
+    }
+  }
+
+  .btn-custom {
+    background-color: #546ce8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-right: 10px;
+    &:hover {
+      background-color: #546ce8;
+    }
+  }
+  .btn-thanhToan {
+    background-color: white;
+    color: #546ce8;
+    border: 1px solid #546ce8;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-right: 10px;
+    &:hover {
+      background-color: #546ce8;
+      color: white;
+    }
+  }
+
+  .quantity-input {
+    width: 45px;
+    padding-left: 10px;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    &:focus {
+      outline: none;
+    }
+  }
+}
